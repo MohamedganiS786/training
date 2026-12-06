@@ -1,0 +1,12 @@
+total = float(input())
+present = float(input())
+att = (present / total) * 100
+print(f"Attendance Percentage: {att:.2f}%")
+if att >= 95:
+    print("Excellent Attendance")
+elif att >= 85:
+    print("Good Attendance")
+elif att >= 75:
+    print("Eligible for Examination")
+else:
+    print("Not Eligible")

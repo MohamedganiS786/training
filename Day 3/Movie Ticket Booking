@@ -1,0 +1,13 @@
+a=int(input())
+p=float(input())
+if a<12:
+    d=p*0.50
+elif a<=25:
+    d=p*0.20
+elif a<=59:
+    d=0.0
+else:
+    d=p*0.30
+f=p-d
+print("Discount: Rs.",d)
+print("Final Ticket Price: Rs.",f)

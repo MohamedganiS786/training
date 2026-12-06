@@ -1,0 +1,13 @@
+deposit=int(input())
+if deposit>500000:
+  interest=deposit*8/100
+elif deposit>=200000:
+  interest=deposit*6/100
+elif deposit>=50000:
+  interest=deposit*4/100
+else:
+  interest=deposit*2/100
+  
+print(f"Annual Interest: Rs. {interest:.2f}")
+amount=deposit+interest
+print(f"Maturity Amount: Rs. {amount:.2f}")

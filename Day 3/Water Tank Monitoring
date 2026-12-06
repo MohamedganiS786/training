@@ -1,0 +1,11 @@
+n=int(input())
+if n==0:
+  print("Empty Tank")
+elif 1 <= n <= 25 :
+  print("Low Water")
+elif 26 <= n <= 75:
+  print("Medium Water")
+elif 76 <= n <= 99:
+  print("High Water")
+else:
+  print("Tank Full")

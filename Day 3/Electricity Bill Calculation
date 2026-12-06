@@ -1,0 +1,10 @@
+units = int(input())
+if units <= 100:
+    bill = units * 2
+elif units <= 200:
+    bill = (200) + (units - 100) * 3
+elif units <= 300:
+    bill = (200) + (300) + (units - 200) * 5
+else:
+    bill = (200) + (300) + (500) + (units - 300) * 7
+print(f"Electricity Bill: Rs. {bill}")

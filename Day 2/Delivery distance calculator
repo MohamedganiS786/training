@@ -1,0 +1,2 @@
+distance = float(input())
+print("Whole-number distance:", int(distance))

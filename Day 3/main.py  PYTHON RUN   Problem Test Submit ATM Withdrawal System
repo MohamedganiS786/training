@@ -1,0 +1,13 @@
+balance=float(input())
+withdrawal=int(input())
+if withdrawal<=0:
+  print("Invalid withdrawal amount")
+elif withdrawal%100!=0:
+  print("Withdrawal amount must be a multiple of 100")
+elif withdrawal>balance:
+  print("Insufficient balance")
+elif balance-withdrawal<1000:
+  print("Minimum balance of Rs. 1000 must be maintained")
+else:
+  balance=balance-withdrawal
+  print(f"Remaining Balance: {balance:.0f}")

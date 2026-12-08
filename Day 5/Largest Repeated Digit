@@ -1,0 +1,10 @@
+n = input()
+freq = [0] * 10
+for digit in n:
+    freq[int(digit)] += 1
+found = -1
+for i in range(9, -1, -1):
+    if freq[i] >= 2:
+        found = i
+        break
+print(found)

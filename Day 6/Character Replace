@@ -1,0 +1,10 @@
+s = input()
+a = input()
+b = input()
+result = ""
+for i in s:
+    if i == a:
+        result = result + b
+    else:
+        result = result + i
+print(result)

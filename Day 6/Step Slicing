@@ -1,0 +1,12 @@
+T = int(input())
+for _ in range(T):
+    s, k = input().split()
+    k = int(k)
+    result = ""
+    if k > 0:
+        for i in range(0, len(s), k):
+            result = result + s[i]
+    else:
+        for i in range(len(s) - 1, -1, k):
+            result = result + s[i]
+    print(result)

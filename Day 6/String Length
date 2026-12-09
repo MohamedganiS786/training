@@ -1,0 +1,5 @@
+p=input()
+count=0
+for i in p:
+  count+=1
+print(count)

@@ -1,0 +1,11 @@
+s = input()
+start = 0
+end = len(s) - 1
+while start <= end and s[start] == ' ':
+    start += 1
+while end >= start and s[end] == ' ':
+    end -= 1
+result = ""
+for i in range(start, end + 1):
+    result = result + s[i]
+print(result)

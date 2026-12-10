@@ -1,0 +1,11 @@
+s=input()
+r=""
+for i in range(len(s)):
+    if i==0 or s[i-1]==" ":
+        if r!="":
+            r+="."
+        ch=s[i]
+        if ch>='a' and ch<='z':
+            ch=chr(ord(ch)-32)
+        r+=ch
+print(r)

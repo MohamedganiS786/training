@@ -1,0 +1,7 @@
+s = input()
+ch=input()
+res=" "
+for i in s:
+  if i != ch:
+    res += i
+print(res)

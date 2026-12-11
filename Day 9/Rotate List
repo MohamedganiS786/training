@@ -1,0 +1,10 @@
+n = int(input().strip())
+arr = []
+while len(arr) < n:
+    arr.extend(map(int, input().split()))
+arr = arr[:n]
+k = int(input().strip())
+if n > 0:
+    k = k % n
+    arr = arr[-k:] + arr[:-k] if k else arr
+print(arr)

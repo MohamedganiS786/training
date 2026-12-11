@@ -1,0 +1,9 @@
+n = int(input().strip())
+if n == 0:
+    print()
+else:
+    nums = []
+    while len(nums) < n:
+        nums.extend(map(int, input().split()))
+    unique = list(dict.fromkeys(nums[:n]))
+    print(*unique)

@@ -1,0 +1,8 @@
+R, C = map(int, input().split())
+product = 1
+for r in range(R):
+    row = list(map(int, input().split()))
+    for c in range(C):
+        if r == 0 or r == R - 1 or c == 0 or c == C - 1:
+            product *= row[c]
+print(product)

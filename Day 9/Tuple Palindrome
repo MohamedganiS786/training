@@ -1,0 +1,9 @@
+n = int(input().strip())
+items = []
+while len(items) < n:
+    items.extend(map(int, input().split()))
+tup = tuple(items[:n])
+if tup == tup[::-1]:
+    print("YES")
+else:
+    print("NO")

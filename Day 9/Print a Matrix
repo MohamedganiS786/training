@@ -1,0 +1,12 @@
+dims = []
+while len(dims) < 2:
+    dims.extend(map(int, input().split()))
+r, c = dims[0], dims[1]
+total = r * c
+vals = []
+while len(vals) < total:
+    vals.extend(map(int, input().split()))
+idx = 0
+for _ in range(r):
+    print(*vals[idx:idx + c])
+    idx += c
